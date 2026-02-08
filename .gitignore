@@ -1,0 +1,92 @@
+# ==================================
+# 1. GENERELLE SYSTEM & IDE DATEIEN
+# ==================================
+# Betriebssystem-Dateien (Müll von Mac/Windows)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE Dateien (IntelliJ, Eclipse, VS Code)
+# Wir wollen keine lokalen User-Settings im Repo haben
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.launch
+*.sublime-workspace
+
+# ==================================
+# 2. BACKEND (JAVA / SPRING BOOT)
+# ==================================
+# Kompilierte Klassen und Build-Ordner
+target/
+bin/
+build/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Paketierte Dateien (falls mal was lokal gebaut wird)
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper (Optional: Manche checken das ein, manche nicht. 
+# Wenn du es sauber willst, lass es drin, aber ignoriere die generierte .jar)
+.mvn/wrapper/maven-wrapper.jar
+
+# Temporäre Dateien
+*.bak
+*.swp
+
+# ==================================
+# 3. FRONTEND (ALLGEMEIN: NODE / NPM)
+# ==================================
+# Das WICHTIGSTE: Niemals node_modules hochladen!
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================
+# 4. FRONTEND SPEZIFISCH (REACT & ANGULAR)
+# ==================================
+# Angular Build Output & Cache
+dist/
+.angular/
+.sass-cache/
+connect.lock
+coverage/
+lib/
+
+# React Build Output
+build/
+
+# Testing
+test-results/
+cypress/videos/
+cypress/screenshots/
+
+# ==================================
+# 5. SECURITY & UMWELTVARIABLEN (WICHTIG!)
+# ==================================
+# Niemals Passwörter oder API Keys hochladen!
+.env
+.env.local
+.env.*.local
+.env.test
+.env.production
+
+# Falls du später Docker nutzt
+.docker/
+docker-compose.override.yml
+
+# Spring Boot spezifische Secrets (falls du lokale Configs hast)
+# application-secret.properties
+# application-dev.properties
