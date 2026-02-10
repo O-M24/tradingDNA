@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TradingpsyBackendApplication {
+public class TradingPsyBackendApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(TradingpsyBackendApplication.class, args);
+		SpringApplication.run(TradingPsyBackendApplication.class, args);
 	}
 
 }
